@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lucía Fernández",
+    "edad": 24,
+    "email": "luciaf@gmail.com"
+  },
+  {
+    "id": 2,
+    "nombre": "Tomás Rivas",
+    "edad": 30,
+    "email": "tomasrivas@hotmail.com"
+  },
+  {
+    "id": 3,
+    "nombre": "Antonella Miño",
+    "edad": 28,
+    "email": "antonellamino@gmail.com"
+  },
+  {
+    "id": 4,
+    "nombre": "Camila Gómez",
+    "edad": 26,
+    "email": "camilagomez@gmail.com"
+  },
+  {
+    "id": 5,
+    "nombre": "Juan López",
+    "edad": 33,
+    "email": "juanlopez@yahoo.com"
+  },
+  {
+    "id": 6,
+    "nombre": "Martina Duarte",
+    "edad": 22,
+    "email": "martinad23@gmail.com"
+  },
+  {
+    "id": 7,
+    "nombre": "Santiago Paredes",
+    "edad": 35,
+    "email": "santi.paredes@gmail.com"
+  },
+  {
+    "id": 8,
+    "nombre": "Valentina Torres",
+    "edad": 29,
+    "email": "valentorres@gmail.com"
+  },
+  {
+    "id": 9,
+    "nombre": "Joaquín Díaz",
+    "edad": 31,
+    "email": "joaquin.diaz@hotmail.com"
+  },
+  {
+    "id": 10,
+    "nombre": "Carla Ramírez",
+    "edad": 27,
+    "email": "carlaramirez@gmail.com"
+  },
+  {
+    "id": 11,
+    "nombre": "Martina Fernandez",
+    "edad": 27,
+    "email": "martina@gmail.com"
+  },
+  {
+    "id": 12,
+    "nombre": "Tokyo Miño",
+    "edad": 20,
+    "email": "tokyo@hotmail.com"
+  }
+]
